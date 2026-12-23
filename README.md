@@ -2,6 +2,8 @@
 
 Jogo educativo de aventura para tablet, protagonizado pela princesa Marina e seu mascote Pipo.
 
+![alt text](image.png)
+
 ## Requisitos
 
 - Node.js 20.19+ ou 22.12+
@@ -67,7 +69,7 @@ npm run build
 ### Painel dos pais
 
 - A rota `/parents` pede uma conta parental e volta a bloquear o painel quando se navega para fora dele.
-- O histórico é criado no momento da conclusão da missão; os dados antigos são preservados e não recebem eventos históricos inventados.
-- Tentativas e acertos por habilidade passam a ser registrados a partir desta versão. O resumo não reconstrói desempenho anterior que não era armazenado.
-- O tempo de uso é contado enquanto a página permanece visível, salvo localmente e limitado a 60 segundos por gravação para não inflar períodos de suspensão do dispositivo.
-- A barreira parental é uma proteção de navegação em cliente local, não autenticação forte: os dados e o código continuam no dispositivo.
+- O histï¿½rico ï¿½ criado no momento da conclusï¿½o da missï¿½o; os dados antigos sï¿½o preservados e nï¿½o recebem eventos histï¿½ricos inventados.
+- Tentativas e acertos por habilidade passam a ser registrados a partir desta versï¿½o. O resumo nï¿½o reconstrï¿½i desempenho anterior que nï¿½o era armazenado.
+- O tempo de uso ï¿½ contado enquanto a pï¿½gina permanece visï¿½vel, salvo localmente e limitado a 60 segundos por gravaï¿½ï¿½o para nï¿½o inflar perï¿½odos de suspensï¿½o do dispositivo.
+- A barreira parental ï¿½ uma proteï¿½ï¿½o de navegaï¿½ï¿½o em cliente local, nï¿½o autenticaï¿½ï¿½o forte: os dados e o cï¿½digo continuam no dispositivo.
