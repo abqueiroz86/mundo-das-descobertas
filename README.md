@@ -2,6 +2,9 @@
 
 Jogo educativo de aventura para tablet, protagonizado pela princesa Marina e seu mascote Pipo.
 
+<img width="1347" height="527" alt="image" src="https://github.com/user-attachments/assets/4607779b-14e5-4963-a7a5-3692fb7fc6e9" />
+
+
 ## Requisitos
 
 - Node.js 20.19+ ou 22.12+
